@@ -8,3 +8,49 @@
 | `session_token` | string | not null, unique, indexed |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
+
+## `posts`
+| column name | data type | details |
+| ----------- | --------- | ------- |
+| `id`        | integer   | not null, primary key |
+| `author_id` | integer | not null, indexed |
+| `friend_id` | integer | optional |
+| `body` | text | not null |
+| `hide` | boolean | not null |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
+
+## `comments`
+| column name | data type | details |
+| ----------- | --------- | ------- |
+| `id`        | integer   | not null, primary key |
+| `post_id` | integer | not null, indexed |
+| `author_id` | integer | not null, indexed |
+| `body` | text | not null |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
+
+## `profiles`
+| column name | data type | details |
+| ----------- | --------- | ------- |
+| `id`        | integer   | not null, primary key |
+| `user_id` | integer | not null, indexed |
+| `phone_number | string | optional |
+| `address` | string | optional |
+| `bio` | text | optional |
+| `profile_img_url` | string | optional |
+| `cover_img_url` | string | optional |
+| `birth_date` | datetime | optional |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
+
+## `friends`
+| column name | data type | details |
+| ----------- | --------- | ------- |
+| `id`        | integer   | not null, primary key |
+| `me_id` | integer | not null, indexed |
+| `you_id` | integer | not null, indexed |
+| `request_status` | boolean | not null |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
+
