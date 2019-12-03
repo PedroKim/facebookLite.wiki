@@ -1,4 +1,4 @@
 Welcome to the facebookLite wiki!
 # FacebookLite Design Documents
-- MVP list
-- Schema
+- [MVP List](https://github.com/PedroKim/facebookLite/wiki/MVP-List)
+- [Schema](https://github.com/PedroKim/facebookLite/wiki/Schema)
