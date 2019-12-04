@@ -16,7 +16,7 @@
 | `author_id` | integer | not null, indexed |
 | `friend_id` | integer | optional |
 | `body` | text | not null |
-| `hide` | boolean | not null |
+| `hidden` | boolean | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
@@ -35,6 +35,7 @@
 | ----------- | --------- | ------- |
 | `id`        | integer   | not null, primary key |
 | `user_id` | integer | not null, indexed |
+| `name` | string | not null |
 | `phone_number | string | optional |
 | `address` | string | optional |
 | `bio` | text | optional |
@@ -48,8 +49,8 @@
 | column name | data type | details |
 | ----------- | --------- | ------- |
 | `id`        | integer   | not null, primary key |
-| `me_id` | integer | not null, indexed |
-| `you_id` | integer | not null, indexed |
+| `requester_id` | integer | not null, indexed |
+| `requestee_id` | integer | not null, indexed |
 | `request_status` | boolean | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
