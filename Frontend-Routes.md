@@ -2,3 +2,35 @@
 - Root
     - App
         - (main component)
+- not logged in
+  - #### `/`
+    - `Splash`
+      - `SignInForm`
+      - `SignUpForm`
+- logged in
+  - #### `/`
+    - `PostForm`
+    - `PostIndex`
+      - `PostItem`
+        - `CommentsList`
+          - `CommentsListItem`
+    - `FriendRequestIndex`
+      - `FriendRequestItem`
+  - #### `/users/:user_id`
+    - `PostForm`
+    - `PostIndex` - filtered list for one user
+      - `PostItem`
+        - `CommentsList`
+          - `CommentsListItem`
+    - `ProfileDetail`
+      - `ProfileEditForm`
+    - `FriendsList`
+      - `FriendListItem`
+  - #### `/posts/:post_id` - for viewing a single post
+    - `PostItem`
+      - `CommentsList`
+        - `CommentsListItem`
+  - #### `/signout` - user sign out
+  - #### `/profiles/:profile_id`
+    - `ProfileDetail`
+  
