@@ -1,7 +1,9 @@
 # Frontend Routes
 - Root
     - App
+        - `Header` - contains links to profile, logout, search, and friend requests
         - (main component)
+        - `Footer` - contains links to my github, linkedIn and angelList
 - not logged in
   - #### `/`
     - `Splash`
