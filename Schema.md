@@ -4,8 +4,16 @@
 | ----------- | --------- | ------- |
 | `id`        | integer   | not null, primary key |
 | `email`     | string    | not null, unique, indexed |
+| `fname` | string | not null |
+| `lname` | string | not null |
+| `birth_date` | datetime | not null |
 | `password_digest` | string | not null |
 | `session_token` | string | not null, unique, indexed |
+| `phone_number` | string | optional |
+| `address` | string | optional |
+| `bio` | text | optional |
+| `profile_img_url` | string | optional |
+| `cover_img_url` | string | optional |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
@@ -24,24 +32,10 @@
 | column name | data type | details |
 | ----------- | --------- | ------- |
 | `id`        | integer   | not null, primary key |
+| `parent_id` | integer | optional |
 | `post_id` | integer | not null, indexed |
 | `author_id` | integer | not null, indexed |
 | `body` | text | not null |
-| `created_at` | datetime | not null |
-| `updated_at` | datetime | not null |
-
-## `profiles`
-| column name | data type | details |
-| ----------- | --------- | ------- |
-| `id`        | integer   | not null, primary key |
-| `user_id` | integer | not null, indexed |
-| `name` | string | not null |
-| `phone_number | string | optional |
-| `address` | string | optional |
-| `bio` | text | optional |
-| `profile_img_url` | string | optional |
-| `cover_img_url` | string | optional |
-| `birth_date` | datetime | optional |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
