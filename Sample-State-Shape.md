@@ -6,7 +6,7 @@
           1: {
             id: 1,
             body: "Anyone wanna grab a beer?",
-            updatedAt: "2019-11-20 12:20:29 -0800"
+            updatedAt: "2019-11-20 12:20:29 -0800",
             authorId: 1,
             friendId: null,
             hidden: true or false
@@ -14,7 +14,7 @@
           2: {
             id: 2,
             body: "How are you doing John?",
-            updatedAt: "2019-11-04 12:20:29 -0800"
+            updatedAt: "2019-11-04 12:20:29 -0800",
             authorId: 3,
             friendId: 1,
             hidden: true or false
@@ -65,6 +65,7 @@
           phoneNumber: "123-456-7890",
           address: "New York, New York",
           birthDate: "1995-03-03",
+          gender: "Male",
           bio: "This is John's page",
           profileImgUrl: null,
           coverImgUrl: null,
@@ -78,6 +79,7 @@
           phoneNumber: null,
           address: "Flushing, New York",
           birthDate: "1993-08-21",
+          gender: "Male",
           bio: "Ken ken ken",
           profileImgUrl: null,
           coverImgUrl: null
@@ -91,6 +93,7 @@
           phoneNumber: null,
           address: "Fort Lee, New Jersey",
           birthDate: "1997-05-07",
+          gender: "Male",
           bio: "YOLO",
           profileImgUrl: null,
           coverImgUrl: null,
@@ -104,9 +107,10 @@
           phoneNumber: null,
           address: null,
           birthDate: "1993-06-22",
+          gender: "Female",
           bio: "This is Ashley",
           profileImgUrl: null,
-          coverImgUrl: null
+          coverImgUrl: null,
           authoredPosts: [],
           authoredComments: []
         }
