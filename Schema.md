@@ -11,7 +11,7 @@
 | `password_digest` | string | not null |
 | `session_token` | string | not null, unique, indexed |
 | `phone_number` | string | optional |
-| `address` | string | optional |
+| `current_city` | string | optional |
 | `bio` | text | optional |
 | `profile_img_url` | string | optional |
 | `cover_img_url` | string | optional |
