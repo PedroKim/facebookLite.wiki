@@ -7,7 +7,9 @@
 
 ### users
 - `POST /api/users` - sign up
-- `GET /api/users` - get user info and profile via associated table
+- `GET /api/users` - get users info and profile
+- `GET /api/users/:id` - get a user info and profile
+- `PATCH /api/users/:id` - edit a user info and profile
 
 ### posts
 - `GET /api/posts` - get most recent posts (for news feed)
@@ -18,12 +20,8 @@
 - `GET /api/users/:user_id/posts` - get posts for a single user (for posts on user's wall)
 
 ### comments
-- `POST /api/comments` - create a post
-- `PATCH /api/comments/:id` - edit a post
-
-### profiles
-- ~~`GET /api/profiles/:id` - get a profile~~
-- `PATCH /api/profiles/:id` - edit a profile
+- `POST /api/posts/:post_id/comments` - create a comment on a specific post
+- `PATCH /api/posts/:post_id/comments/:id` - edit a comment on a specific post
 
 ### friends
 - `GET /api/friends` - get friends
