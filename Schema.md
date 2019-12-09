@@ -7,6 +7,7 @@
 | `fname` | string | not null |
 | `lname` | string | not null |
 | `birth_date` | datetime | not null |
+| `gender` | string | not null |
 | `password_digest` | string | not null |
 | `session_token` | string | not null, unique, indexed |
 | `phone_number` | string | optional |
