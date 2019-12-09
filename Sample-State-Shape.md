@@ -17,7 +17,7 @@
             updatedAt: "2019-11-04 12:20:29 -0800"
             authorId: 3,
             friendId: 1,
-            hidden: true/false
+            hidden: true or false
           }
         },
         comments: {
