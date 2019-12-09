@@ -13,6 +13,7 @@
 | `phone_number` | string | optional |
 | `current_city` | string | optional |
 | `bio` | text | optional |
+| `hometown` | string | optional |
 | `profile_img_url` | string | optional |
 | `cover_img_url` | string | optional |
 | `created_at` | datetime | not null |
