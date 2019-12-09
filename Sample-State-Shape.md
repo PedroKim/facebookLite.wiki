@@ -6,17 +6,17 @@
           1: {
             id: 1,
             body: "Anyone wanna grab a beer?",
-            updated_at: "2019-11-20 12:20:29 -0800"
-            author_id: 1,
-            friend_id: null,
+            updatedAt: "2019-11-20 12:20:29 -0800"
+            authorId: 1,
+            friendId: null,
             hidden: true or false
           },
           2: {
             id: 2,
             body: "How are you doing John?",
-            updated_at: "2019-11-04 12:20:29 -0800"
-            author_id: 3,
-            friend_id: 1,
+            updatedAt: "2019-11-04 12:20:29 -0800"
+            authorId: 3,
+            friendId: 1,
             hidden: true/false
           }
         },
@@ -24,35 +24,35 @@
           1: {
             id: 1,
             body: "Me! me! me!",
-            post_id: 1,
-            author_id: 4,
-            updated_at: "2019-11-04 12:20:29 -0800"
+            postId: 1,
+            authorId: 4,
+            updatedAt: "2019-11-04 12:20:29 -0800"
           },
           2: {
             id: 2,
             body: "Just chillin, u?",
-            post_id: 2,
-            author_id: 1,
-            updated_at: "2019-11-04 12:20:29 -0800"
+            postId: 2,
+            authorId: 1,
+            updatedAt: "2019-11-04 12:20:29 -0800"
           },
           3: {
             id: 3,
             body: "Same same",
-            post_id: 2,
-            author_id: 3,
-            updated_at: "2019-11-04 12:20:29 -0800"
+            postId: 2,
+            authorId: 3,
+            updatedAt: "2019-11-04 12:20:29 -0800"
           }
         },
         friends: {
           1: {
             id: 1,
-            user_id: 3
+            userId: 3
           }
         },
         pendingFriends: {
           3: {
             id: 3,
-            user_id: 7,
+            userId: 7,
             request_status: false
           }
         }
@@ -62,53 +62,53 @@
           id: 1,
           email: "john_doe@gmail.com",
           name: "John Doe",
-          phone_number: "123-456-7890",
+          phoneNumber: "123-456-7890",
           address: "New York, New York",
-          birth_date: "1995-03-03",
+          birthDate: "1995-03-03",
           bio: "This is John's page",
-          profile_img_url: null,
-          cover_img_url: null,
-          authored_posts: [1],
-          authored_comments: [2]
+          profileImgUrl: null,
+          coverImgUrl: null,
+          authoredPosts: [1],
+          authoredComments: [2]
         },
         3: {
           id: 3,
           email: "ken_ryu@gmail.com",
           name: "Ken Ryu",
-          phone_number: null,
+          phoneNumber: null,
           address: "Flushing, New York",
-          birth_date: "1993-08-21",
+          birthDate: "1993-08-21",
           bio: "Ken ken ken",
-          profile_img_url: null,
-          cover_img_url: null
-          authored_posts: [2],
-          authored_comments: [3]
+          profileImgUrl: null,
+          coverImgUrl: null
+          authoredPosts: [2],
+          authoredComments: [3]
         },
         4: {
           id: 4,
           email: "tim_smith@gmail.com",
           name: "Tim Smith",
-          phone_number: null,
+          phoneNumber: null,
           address: "Fort Lee, New Jersey",
-          birth_date: "1997-05-07",
+          birthDate: "1997-05-07",
           bio: "YOLO",
-          profile_img_url: null,
-          cover_img_url: null,
-          authored_posts: [],
-          authored_comments: [1]
+          profileImgUrl: null,
+          coverImgUrl: null,
+          authoredPosts: [],
+          authoredComments: [1]
         },
         7: {
           id: 7,
           email: "ashley_cole@gmail.com",
           name: "Ashley Cole",
-          phone_number: null,
+          phoneNumber: null,
           address: null,
-          birth_date: "1993-06-22",
+          birthDate: "1993-06-22",
           bio: "This is Ashley",
-          profile_img_url: null,
-          cover_img_url: null
-          authored_posts: [],
-          authored_comments: []
+          profileImgUrl: null,
+          coverImgUrl: null
+          authoredPosts: [],
+          authoredComments: []
         }
       },
       ui: {
